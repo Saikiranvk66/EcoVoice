@@ -215,7 +215,7 @@ const heroActions = {
 const statsSection = {
   padding: '2rem 1rem 4rem 1rem',
   position: 'relative',
-  marginTop: '-4rem',
+
   zIndex: 10
 };
 
@@ -292,7 +292,7 @@ const featureItemTitle = {
 };
 
 const featureItemText = {
-  color: 'var(--text-muted)',
+  color: '#9eb4d5',
   fontSize: '0.92rem',
   lineHeight: '1.6'
 };
@@ -343,7 +343,7 @@ const newsContent = {
 
 const newsDate = {
   fontSize: '0.75rem',
-  color: 'var(--text-muted)'
+  color: '#9eb4d5'
 };
 
 const newsTitle = {
@@ -354,7 +354,7 @@ const newsTitle = {
 
 const newsDesc = {
   fontSize: '0.85rem',
-  color: 'var(--text-muted)',
+  color: '#9eb4d5',
   lineHeight: '1.5'
 };
 
